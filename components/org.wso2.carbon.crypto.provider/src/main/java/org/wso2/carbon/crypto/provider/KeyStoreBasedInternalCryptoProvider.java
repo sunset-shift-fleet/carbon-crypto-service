@@ -212,8 +212,8 @@ public class KeyStoreBasedInternalCryptoProvider implements InternalCryptoProvid
 
         Key key = keyStore.getKey(keyAlias, keyPassword.toCharArray());
 
-        if (key instanceof PrivateKey privateKey) {
-            return privateKey;
+        if (key instanceof PrivateKey) {
+            return (PrivateKey) key;
         } else {
             return null;
         }
