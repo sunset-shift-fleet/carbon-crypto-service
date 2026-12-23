@@ -153,8 +153,7 @@
                     <inherited>true</inherited>
                     <configuration>
                         <encoding>UTF-8</encoding>
-                        <source>1.8</source>
-                        <target>1.8</target>
+                        <release>17</release>
                     </configuration>
                 </plugin>
                 <plugin>
@@ -166,6 +165,9 @@
                         <obrRepository>NONE</obrRepository>
                         <instructions>
                             <SCM-Revision>${buildNumber}</SCM-Revision>
+                            <!-- Keep hand-written DS 1.1 descriptors: bnd annotation processing would require component runtime 1.3, which Equinox DS 1.4.400 (Carbon 4.9/4.10) lacks -->
+                            <_dsannotations>-</_dsannotations>
+                            <Service-Component>OSGI-INF/${project.artifactId}.xml</Service-Component>
                         </instructions>
                     </configuration>
                 </plugin>
@@ -245,7 +247,7 @@
 
         <!-- Plugin versions -->
         <maven.compiler.plugin.version>3.7.0</maven.compiler.plugin.version>
-        <maven.bundle.plugin.version>3.2.0</maven.bundle.plugin.version>
+        <maven.bundle.plugin.version>5.1.9</maven.bundle.plugin.version>
         <maven.buildnumber.plugin.version>1.4</maven.buildnumber.plugin.version>
         <carbon.p2.plugin.version>1.5.3</carbon.p2.plugin.version>
         <pax.logging.api.version>1.10.1</pax.logging.api.version>

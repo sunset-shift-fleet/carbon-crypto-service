@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<scr:component xmlns:scr="http://www.osgi.org/xmlns/scr/v1.1.0" name="org.wso2.carbon.crypto.impl" immediate="true" activate="activate" deactivate="deactivate">
+  <reference name="externalCryptoProvider" cardinality="0..n" policy="dynamic" interface="org.wso2.carbon.crypto.api.ExternalCryptoProvider" bind="setExternalCryptoProvider" unbind="unsetExternalCryptoProvider"/>
+  <reference name="internalCryptoProvider" cardinality="0..n" policy="dynamic" interface="org.wso2.carbon.crypto.api.InternalCryptoProvider" bind="setInternalCryptoProvider" unbind="unsetInternalCryptoProvider"/>
+  <reference name="keyResolver" cardinality="0..n" policy="dynamic" interface="org.wso2.carbon.crypto.api.KeyResolver" bind="setKeyResolver" unbind="unsetKeyResolver"/>
+  <reference name="serverConfigurationService" cardinality="0..n" policy="dynamic" interface="org.wso2.carbon.base.api.ServerConfigurationService" bind="setServerConfigurationService" unbind="unsetServerConfigurationService"/>
+  <implementation class="org.wso2.carbon.crypto.impl.internal.CryptoImplComponent"/>
+</scr:component>

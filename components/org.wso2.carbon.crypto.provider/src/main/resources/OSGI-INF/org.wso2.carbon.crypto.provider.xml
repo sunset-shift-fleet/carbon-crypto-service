@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<scr:component xmlns:scr="http://www.osgi.org/xmlns/scr/v1.1.0" name="org.wso2.carbon.crypto.provider" immediate="true" activate="activate" deactivate="deactivate">
+  <reference name="serverConfigurationService" cardinality="1..1" interface="org.wso2.carbon.base.api.ServerConfigurationService" bind="setServerConfigurationService" unbind="unsetServerConfigurationService"/>
+  <implementation class="org.wso2.carbon.crypto.provider.internal.DefaultCryptoProviderComponent"/>
+</scr:component>
