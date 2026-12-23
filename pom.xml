@@ -153,8 +153,7 @@
                     <inherited>true</inherited>
                     <configuration>
                         <encoding>UTF-8</encoding>
-                        <source>1.8</source>
-                        <target>1.8</target>
+                        <release>17</release>
                     </configuration>
                 </plugin>
                 <plugin>
@@ -205,7 +204,7 @@
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-javadoc-plugin</artifactId>
                 <configuration>
-                    <source>1.8</source>
+                    <source>17</source>
                 </configuration>
                 <executions>
                     <execution>
@@ -245,7 +244,7 @@
 
         <!-- Plugin versions -->
         <maven.compiler.plugin.version>3.7.0</maven.compiler.plugin.version>
-        <maven.bundle.plugin.version>3.2.0</maven.bundle.plugin.version>
+        <maven.bundle.plugin.version>5.1.9</maven.bundle.plugin.version>
         <maven.buildnumber.plugin.version>1.4</maven.buildnumber.plugin.version>
         <carbon.p2.plugin.version>1.5.3</carbon.p2.plugin.version>
         <pax.logging.api.version>1.10.1</pax.logging.api.version>
